@@ -6,7 +6,7 @@
     "test": "node --test firestore.rules.test.js"
   },
   "dependencies": {
-    "@firebase/rules-unit-testing": "5.0.1",
-    "firebase": "12.17.1"
+    "@firebase/rules-unit-testing": "6.0.0",
+    "firebase": "13.5.1"
   }
 }
